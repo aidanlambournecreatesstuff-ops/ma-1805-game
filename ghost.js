@@ -1,5 +1,0 @@
-class Ghost {
-    constructor(){
-        
-    }
-}
