@@ -105,8 +105,6 @@ function preload() {
   post[7] = nPost7;
   post[8] = nPost8;
   post[9] = nPost9;
-
-
 }
 
 function setup() {
@@ -374,6 +372,7 @@ if (clicks > 0){
     post[7] = nPost7;
     post[8] = nPost8;
     post[9] = nPost9;
+    cheers.play();
   }
 }
 }
