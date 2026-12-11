@@ -44,7 +44,7 @@ spmTxt[1] = 'Reduce Screen Time!'
 spmTxt[2] = 'Stop Brainrot!'
 spmTxt[3] = 'Stay Out!'
 spmTxt[4] = 'This Is MY Data!'
-spmTxt[5] = 'REJECT!'
+spmTxt[5] = 'REJECT! REJECT! REJECT!'
 spmTxt[6] = 'Down With Monopoly!'
 spmTxt[7] = 'Down With Slop!'
 spmTxt[8] = 'Protect Our Planet!'
@@ -135,14 +135,14 @@ function draw() {
     
     if (clicks < 11) {
       //Hopeful Stage Comments
-      for (i=0; i<10; i++ ) {
+      for (i=0; i<windowHeight+1500; i++) {
       push();
-      if (x===windowWidth+2000){
-        x=500;
+      if (x===windowWidth+1500){
+        x=100;
       } else {
         x=x+1;
       }
-      fill (200);
+      fill (150);
       text (spmTxt[clicks], x+i*100-1600, i*100-30);
       pop();
     }
@@ -167,8 +167,8 @@ function draw() {
 
 //post 1
 if (clicks > 0){
-    rect (290, 140, 220, 270);
-    image(post[0], 300, 150, 200, 250); 
+    rect (windowWidth/8.5-10, windowHeight/6-10, 220, 270);
+    image(post[0], windowWidth/8.5, windowHeight/6, 200, 250); 
     if (clicks > 12) {
       post[0]= cPost0;
     } 
@@ -177,8 +177,8 @@ if (clicks > 0){
 
   //post 2
   if (clicks > 1) {    //assets 2
-    rect (565, 140, 220, 270);
-    image(post[1], 575, 150, 200, 250);
+    rect (windowWidth/3.5-10, windowHeight/6-10, 220, 270);
+    image(post[1], windowWidth/3.5, windowHeight/6, 200, 250);
     if (clicks > 13){
       post[1] = cPost1;
     }
@@ -186,8 +186,8 @@ if (clicks > 0){
   
   //post 3
   if (clicks > 2) {    //assets 3
-    rect (840, 140, 220, 270);
-    image (post[2], 850, 150, 200, 250);
+    rect (windowWidth/2.2-10, windowHeight/6-10, 220, 270);
+    image (post[2], windowWidth/2.2, windowHeight/6, 200, 250);
     if (clicks > 14){
       post[2] = cPost2;
     }
@@ -195,8 +195,8 @@ if (clicks > 0){
 
   //post 4
   if (clicks > 3) {    //assets 4
-    rect (1115, 140, 220, 270);
-    image (post[3], 1125, 150, 200, 250);
+    rect (windowWidth/1.6-10, windowHeight/6-10, 220, 270);
+    image (post[3], windowWidth/1.6, windowHeight/6, 200, 250);
     if (clicks > 15){
       post[3] = cPost3;
     }
@@ -204,8 +204,8 @@ if (clicks > 0){
 
   //post 5
   if (clicks > 4) {    //assets 5
-    rect (1390, 140, 220, 270);
-    image (post[4], 1400, 150, 200, 250);
+    rect (windowWidth/1.25-10, windowHeight/6-10, 220, 270);
+    image (post[4], windowWidth/1.25, windowHeight/6, 200, 250);
     if (clicks > 16){
       post[4] = cPost4;
     }
@@ -213,8 +213,8 @@ if (clicks > 0){
 
   //post 6
   if (clicks > 5) {    //assets 6
-    rect (290, 540, 220, 270);
-    image (post[5], 300, 550, 200, 250);
+    rect (windowWidth/8.5-10, windowHeight/1.5-10, 220, 270);
+    image (post[5], windowWidth/8.5, windowHeight/1.5, 200, 250);
     if (clicks > 17){
       post[5] = cPost5;
     }
@@ -222,8 +222,8 @@ if (clicks > 0){
 
   //post 7
   if (clicks > 6) {    //assets 7
-    rect (565, 540, 220, 270);
-    image (post [6], 575, 550, 200, 250);
+    rect (windowWidth/3.5-10, windowHeight/1.5-10, 220, 270);
+    image (post [6], windowWidth/3.5, windowHeight/1.5, 200, 250);
     if (clicks > 18){
       post[6] = cPost6;
     }
@@ -231,8 +231,8 @@ if (clicks > 0){
 
   //post 8
   if (clicks > 7) {    //assets 8
-    rect (840, 540, 220, 270);
-    image (post[7], 850, 550, 200, 250);
+    rect (windowWidth/2.2-10, windowHeight/1.5-10, 220, 270);
+    image (post[7], windowWidth/2.2, windowHeight/1.5, 200, 250);
     if (clicks > 19){
       post[7] = cPost7;
     }
@@ -240,8 +240,8 @@ if (clicks > 0){
 
   //post 9
   if (clicks > 8) {    //assets 9
-    rect (1115, 540, 220, 270);
-    image (post[8], 1125, 550, 200, 250);
+    rect (windowWidth/1.6-10, windowHeight/1.5-10, 220, 270);
+    image (post[8], windowWidth/1.6, windowHeight/1.5, 200, 250);
     if (clicks > 20){
       post[8] = cPost8;
     }
@@ -249,8 +249,8 @@ if (clicks > 0){
   
   //post 10
   if (clicks > 9) {    //assets 10
-    rect (1390, 540, 220, 270);
-    image (post[9], 1400, 550, 200, 250);
+    rect (windowWidth/1.25-10, windowHeight/1.5-10, 220, 270);
+    image (post[9], windowWidth/1.25, windowHeight/1.5, 200, 250);
     if (clicks > 21){
       post[9] = cPost9;
     }
@@ -358,21 +358,7 @@ if (clicks > 0){
     text('I guess I better make room for desert', windowWidth/2, windowHeight/2);
   }
   if (clicks > 39) {
-    clicks = 0;
-    op = 0;
-    backCol1 = 230;
-    backCol2 = 235;
-    post[0] = nPost0;
-    post[1] = nPost1;
-    post[2] = nPost2;
-    post[3] = nPost3;
-    post[4] = nPost4;
-    post[5] = nPost5;
-    post[6] = nPost6;
-    post[7] = nPost7;
-    post[8] = nPost8;
-    post[9] = nPost9;
-    cheers.play();
+    window.location.reload();
   }
 }
 }
@@ -383,7 +369,7 @@ function mouseClicked(){
   op=op+3;
 
  //cheers
-  if (clicks <11) {
+  if (clicks < 11) {
     cheers.play();
   }
   
