@@ -38,6 +38,15 @@ cenTxt[19]= 'in MY realm?'
 cenTxt[20]= 'it only makes me stronger'
 cenTxt[21]= 'it only makes me more money.'
 cenTxt[22]= 'you have lost.'
+cenTxt[32]= 'After all of that...'
+cenTxt[33]= 'you still engage?'
+cenTxt[34]= '...'
+cenTxt[35]= 'you really are hopeless.'
+cenTxt[36]= 'I guess you enjoy being a hypocrite.'
+cenTxt[37]= 'Here, have your blog page back.'
+cenTxt[38]= 'If you really are insistent on "fighting the fight"...'
+cenTxt[39]= 'I guess I better make room for dessert'
+
 
 //array to control the comment and spam text throughout the project.
 let spmTxt=[];  
@@ -312,45 +321,23 @@ function draw() {
 
     //Finally, we enter the end of the project. Another rectangle is drawn over everything else to set the scene. 
     if (clicks > 30) {
+     push(0);
      fill (0);
      rect(0, 0, windowWidth, windowHeight);
+     pop();
     }
-    //
-    if (clicks === 32) {
-      textSize (30);
-      fill (random(20, 30));
-      text ('After all of that...', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 33){
-     fill (random(20, 30));
-     text('you still engage?', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 34){
-      fill (random(20, 30));
-      text('...', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 35){
-     fill (random(20, 30));
-     text('you really are hopeless.', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 36){ 
-     fill (random(20, 30));
-     text('I guess you enjoy being a hypocrite.', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 37){
-     fill (random(20, 30));
-     text('Here, have your blog page back.', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 38){
-     fill (random(20, 30));
-      text('If you really are insistent on "fighting the fight"...', windowWidth/2, windowHeight/2);
-    }
-    if (clicks === 39){
-     image (face, 0, 0, windowWidth, windowHeight+300);
-     textSize(50);
+    //This if loop controls the final strings of text as they appear one at a time.
+    if (clicks > 31) {
+    textSize (30);
+    fill (random(20, 30));
+    if (clicks === 39){  //This for loop summons the face and changes the style of the text for the very end of the experience.
+      image (face, 0, 0, windowWidth, windowHeight+300);
+      textSize(50);
       fill (random(40, 50), 0, 0);
-      text('I guess I better make room for desert', windowWidth/2, windowHeight/2);
     }
+    text (cenTxt[clicks], windowWidth/2, windowHeight/2)
+    }
+
     //finally, this loop forces a reset so the user can seamlessly replay the experience.
     if (clicks > 39) {
      window.location.reload();
