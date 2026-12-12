@@ -82,9 +82,9 @@ function preload() {
   //image
   face = loadImage('assets/face-test.png');
   //audio
-  static = loadSound('assets/audio-test.m4a');
-  applause = loadSound('assets/applause-test.m4a');
-  cheers = loadSound('assets/cheer-test.m4a');
+  static = loadSound('assets/static.m4a');
+  applause = loadSound('assets/applause.m4a');
+  cheers = loadSound('assets/cheer.m4a');
   //posts
   nPost0  = loadImage('assets/Watch Your Screen Time!.png');
   nPost1  = loadImage('assets/Dont Doom Scroll!.png');
