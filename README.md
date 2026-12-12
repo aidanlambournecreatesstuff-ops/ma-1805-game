@@ -1,3 +1,25 @@
-yo momma
+## Save The World, A Post At A Time
 
-//Refresh credit - https://sentry.io/answers/how-do-i-refresh-a-page-using-javascript/
+
+## Project Description
+
+## Case Studies
+
+## Online Research and Coding Resources
+
+Refresh credit - https://sentry.io/answers/how-do-i-refresh-a-page-using-javascript/
+
+## Assets and Credits
+
+# Images
+
+# Audio
+
+
+
+
+
+
+
+
+
